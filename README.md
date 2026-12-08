@@ -77,3 +77,12 @@ Przed uruchomieniem powinniśmy dodać odpowiednie ścieżki w zmiennych środow
 * spring.datasource.password=${DB_PASSWORD}
 * urlCSV=${URL_CSV_GOOGLE}
 * urlJson=${URL_JSON_GOOGLE}
+
+## Budowanie (Java 17+, Maven)
+
+```
+mvn -B verify
+```
+
+Wymagane zmienne środowiskowe: `DB_LOGIN`, `DB_PASSWORD`, `URL_CSV_GOOGLE`, `URL_JSON_GOOGLE`.
+CI: `.github/workflows/ci.yml`.
